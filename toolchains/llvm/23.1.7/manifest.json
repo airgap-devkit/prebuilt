@@ -1,0 +1,41 @@
+{
+  "tool": "llvm",
+  "version": "23.1.7",
+  "source": "",
+  "platforms": {
+    "linux-musl": {
+      "archive": "LLVM-23.1.7-Linux-X64-musl.tar.xz",
+      "part_sha256": {
+        "LLVM-23.1.7-Linux-X64-musl.tar.xz.part-aa": "e050acffbf0a32b488f40599cc675b37761e841aa3757b0ef712878a349fd50c",
+        "LLVM-23.1.7-Linux-X64-musl.tar.xz.part-ab": "531fad64e7ca5087c423176e86ba5bec9922c10af44fc3b6b3b5352afb7f6f7b"
+      },
+      "reassemble": "cat LLVM-23.1.7-Linux-X64-musl.tar.xz.part-* | tar -xJ"
+    },
+    "linux-rhel10": {
+      "archive": "LLVM-23.1.7-Linux-X64-rhel10.tar.xz",
+      "part_sha256": {
+        "LLVM-23.1.7-Linux-X64-rhel10.tar.xz.part-aa": "46f51d213fc5f905661122cab03aecc4ac7e2b537bd910ff8ec6d557a920b951",
+        "LLVM-23.1.7-Linux-X64-rhel10.tar.xz.part-ab": "f1097cd89060ca73253e7767e42b3b54cdec9cc2e2a850e6655f25433a462ae8"
+      },
+      "reassemble": "cat LLVM-23.1.7-Linux-X64-rhel10.tar.xz.part-* | tar -xJ"
+    },
+    "linux-rhel8": {
+      "archive": "LLVM-23.1.7-Linux-X64-rhel8.tar.xz",
+      "part_sha256": {
+        "LLVM-23.1.7-Linux-X64-rhel8.tar.xz.part-aa": "1414e6edf028778fe0179987599fba5b4f5b6ce92e78cd86099c99c4c87ae975",
+        "LLVM-23.1.7-Linux-X64-rhel8.tar.xz.part-ab": "81840c752565a2cb4ad6c306d9114dbfb6214326a7de070a616e561a83b58d99"
+      },
+      "reassemble": "cat LLVM-23.1.7-Linux-X64-rhel8.tar.xz.part-* | tar -xJ"
+    },
+    "linux-rhel9": {
+      "archive": "LLVM-23.1.7-Linux-X64-rhel9.tar.xz",
+      "part_sha256": {
+        "LLVM-23.1.7-Linux-X64-rhel9.tar.xz.part-aa": "3e2c2aec4da9b60474a1841764dd0d1c54d5fc5d233fd6b1ff988317366d1b16",
+        "LLVM-23.1.7-Linux-X64-rhel9.tar.xz.part-ab": "23c498cfe24a8ddda1ad2dfccf0b7672721ec41e4d940c63e9038cf5ae3d7fb1"
+      },
+      "reassemble": "cat LLVM-23.1.7-Linux-X64-rhel9.tar.xz.part-* | tar -xJ"
+    }
+  },
+  "compression": "tar.gz+zip",
+  "part_size_mb": 50
+}
