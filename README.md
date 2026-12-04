@@ -48,13 +48,6 @@ CMake 4.3.1 prebuilt binaries. Both files are under 49MB -- no split required.
 | `cmake-4.3.1-linux-x86_64.tar.gz` | Linux x86_64 |
 | `cmake-4.3.1.tar.gz` | Source tarball |
 
-### `dev-tools/servy/`
-Servy 7.9 Windows service manager. Single file under 100MB -- no split required.
-
-| File | Format |
-|------|--------|
-| `servy-7.9-x64-portable.7z` | `.7z` portable |
-
 ### `dev-tools/conan/`
 Conan 2.27.1 self-contained executables. Both files under 49MB -- no split required.
 
